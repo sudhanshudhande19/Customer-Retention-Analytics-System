@@ -1,0 +1,26 @@
+# Passwords and secrets
+.env
+*.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+
+# Trained models (created again by Task 4)
+*.pkl
+
+# Jupyter, editor and OS files
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+Task_1_Data_Preparation/dataset/
+*.csv
+*.xlsx
+*.db
